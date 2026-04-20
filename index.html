@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portafolio | Antoni Amadiel Tiú Lopez</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* NAVBAR */
+nav {
+    background: #0a192f;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav h1 {
+    font-size: 18px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav ul li a:hover {
+    color: #64ffda;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(120deg, #0a192f, #112240);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 28px;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* SECCIONES */
+.section {
+    padding: 40px 20px;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* TARJETAS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #0a192f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE NAV */
+.menu-toggle {
+    display: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+@media(max-width: 768px) {
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background: #0a192f;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        padding: 10px;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>Antoni Tiú Lopez</h1>
+    <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+    <ul id="menu">
+        <li><a href="#about">Sobre mí</a></li>
+        <li><a href="#skills">Habilidades</a></li>
+        <li><a href="#experience">Experiencia</a></li>
+        <li><a href="#mission">Misión</a></li>
+        <li><a href="#contact">Contacto</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h2>Portafolio Profesional</h2>
+    <p>Antoni Amadiel Tiú Lopez | Abogado, Notario & Desarrollador Web</p>
+</section>
+
+<section id="about" class="section">
+    <h2>Sobre mí</h2>
+    <div class="cards">
+        <div class="card">
+            <p>Soy Antoni Amadiel Tiú Lopez, abogado y notario con más de 3 años de experiencia en el ámbito legal, especializado en asesoría jurídica empresarial, contratos y procesos administrativos.</p>
+        </div>
+        <div class="card">
+            <p>Resido en Flores Costa Cuca, Quetzaltenango, y cuento con una sólida formación en tecnología, destacándome como desarrollador web y experto en Scratch.</p>
+        </div>
+        <div class="card">
+            <p>Además, poseo habilidades en diseño gráfico e informática, lo que me permite ofrecer soluciones integrales modernas y eficientes.</p>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="section">
+    <h2>Habilidades</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Área Legal</h3>
+            <p>Derecho civil, contratos, asesoría empresarial, redacción jurídica avanzada y notarización de documentos.</p>
+        </div>
+        <div class="card">
+            <h3>Desarrollo Web</h3>
+            <p>HTML, CSS, JavaScript, diseño responsive, UX/UI moderno y desarrollo de sistemas web.</p>
+        </div>
+        <div class="card">
+            <h3>Diseño Gráfico</h3>
+            <p>Creación de identidades visuales, branding, edición digital y contenido multimedia.</p>
+        </div>
+        <div class="card">
+            <h3>Informática</h3>
+            <p>Mantenimiento de sistemas, soporte técnico, seguridad informática y automatización.</p>
+        </div>
+    </div>
+</section>
+
+<section id="experience" class="section">
+    <h2>Experiencia</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Consultor Legal</h3>
+            <p>Asesoría a empresas locales en procesos legales, contratos y cumplimiento normativo.</p>
+        </div>
+        <div class="card">
+            <h3>Desarrollador Freelance</h3>
+            <p>Creación de sitios web modernos para negocios y emprendedores en crecimiento.</p>
+        </div>
+        <div class="card">
+            <h3>Diseñador Creativo</h3>
+            <p>Desarrollo de material gráfico profesional para marcas personales y corporativas.</p>
+        </div>
+    </div>
+</section>
+
+<section id="mission" class="section">
+    <h2>Misión y Visión</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Misión</h3>
+            <p>Brindar servicios legales y tecnológicos de alta calidad, combinando innovación, ética profesional y compromiso para ofrecer soluciones integrales que impulsen el crecimiento de personas y empresas.</p>
+        </div>
+        <div class="card">
+            <h3>Visión</h3>
+            <p>Ser un profesional reconocido a nivel regional por la excelencia en el ámbito legal y tecnológico, destacando por la innovación, liderazgo y contribución al desarrollo digital y jurídico.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contacto</h2>
+    <div class="cards">
+        <div class="card">
+            <p>Email: antoni.tiu@email.com</p>
+            <p>Teléfono: +502 1234 5678</p>
+            <p>Ubicación: Quetzaltenango, Guatemala</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Antoni Amadiel Tiú Lopez | Portafolio Profesional</p>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("menu").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
